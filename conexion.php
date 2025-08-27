@@ -5,7 +5,7 @@
 function conectar_bd(){
 
 $servidor = "localhost";
-$bd = "jjj";
+$bd = "db_evolutionit";
 $usuario = "evolutionit";
 $pass = "MartiJuliPipi";
 
